@@ -14,6 +14,19 @@ repository.
 
 This repository is subject to the Uniswap V3 bug bounty program, per the terms defined [here](./bug-bounty.md).
 
+## Running unit tests
+
+From a fresh checkout, use Node.js 22 and Yarn Classic (1.x) to run the [CI test steps](.github/workflows/tests.yml).
+
+```sh
+yarn install --frozen-lockfile
+yarn compile
+yarn test
+```
+
+The frozen install uses the dependency versions in `yarn.lock`. Compile first to generate the TypeChain definitions
+imported by the tests.
+
 ## Local deployment
 
 In order to deploy this code to a local testnet, you should install the npm package
